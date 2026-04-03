@@ -1,0 +1,17 @@
+{
+  "version": 2,
+  "functions": {
+    "api/bot.py": {
+      "maxDuration": 30,
+      "memory": 1024,
+      "runtime": "python3.9"
+    }
+  },
+  "routes": [
+    {
+      "src": "/api/bot",
+      "dest": "/api/bot.py"
+    }
+  ],
+  "ignoreCommand": "git ls-files --others --ignored --exclude-standard"
+}

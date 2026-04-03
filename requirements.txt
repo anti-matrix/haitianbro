@@ -1,0 +1,4 @@
+groq==1.0.0
+requests==2.31.0
+requests-oauthlib==2.0.0
+vercel-kv==0.3.0

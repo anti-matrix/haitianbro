@@ -12,6 +12,5 @@
       "src": "/api/bot",
       "dest": "/api/bot.py"
     }
-  ],
-  "ignoreCommand": "git ls-files --others --ignored --exclude-standard"
+  ]
 }
